@@ -1,0 +1,17 @@
+{
+  "name": "aut-local-sqlite-personal-tools",
+  "displayName": "Building Fast Local-First Personal Utilities Backed by SQLite (Xây dựng công cụ cá nhân Local-First tốc độ cao với SQLite)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-local-sqlite-personal-tools",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Fast Local-First Personal Utilities Backed by SQLite | Xây dựng công cụ cá nhân Local-First tốc độ cao với SQLite - Kiến trúc ứng dụng CLI và tiện ích năng suất cá nhân chạy",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-local-sqlite-personal-tools (Xây dựng công cụ cá nhân Local-First tốc độ cao với SQLite) to my current task",
+    "Validate inputs and checklist for aut-local-sqlite-personal-tools"
+  ]
+}
